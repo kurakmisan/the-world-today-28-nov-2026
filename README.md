@@ -22,6 +22,30 @@ photographs), 1024×1024, JPEG, under 1 MiB. The date
 **"Saturday, 28 November 2026"** is printed in the header so the image names
 the day it sums up.
 
+## Text alternative (alt text)
+
+The image ships with its own text alternative embedded inside the JPEG as a
+COM segment (1176 characters), and `main.py` refuses to copy the image
+unless that segment is present and byte-identical to the text below:
+
+> Alt text: The World Today - Saturday, 28 November 2026. One image summing
+> up the day's world news. 1. Afghanistan - Blast beside a school kills 10
+> in Kunar: a mining-explosives depot blast hits a school in Asadabad; 110+
+> wounded, mostly children. Source: AP. 2. Ukraine - Russia claims 1,246
+> drones downed in one night: Russian strikes kill at least 10 civilians in
+> Ukraine; Kyiv says it downed 141 of 162 drones. Source: Reuters / AP.
+> 3. Saudi Arabia - Missile aimed at Riyadh is intercepted: Saudi air
+> defences stop a Houthi cruise missile, the third weapon type fired at the
+> kingdom in 72 hours. Source: SPA / AP. 4. Gaza - Strike kills two MSF
+> staff in Gaza City: two clinic watchmen killed near an MSF clinic; 17 MSF
+> staff have now been killed in Gaza. Source: MSF / AP. 5. Australia -
+> Liberals sweep Victoria in a landslide: Jess Wilson to become the state's
+> first popularly elected female premier; Labor out after 12 years. Source:
+> AAP. 6. Taiwan - Taiwan votes; nuclear power returns: KMT keeps Taipei,
+> DPP takes Taichung; voters back ending the nuclear-free policy as China
+> sends 33 warplanes. Source: AP / CEC. All events first reported on
+> Saturday 28 November 2026.
+
 ## Run it
 
 ```sh
