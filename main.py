@@ -97,6 +97,8 @@ def parse_jpeg(data: bytes) -> tuple[int, int]:
         pos += 2 + seg_len
     if width is None or height is None:
         raise ValueError("no SOF marker found")
+    if width <= 0 or height <= 0:
+        raise ValueError(f"invalid SOF dimensions {width}x{height}")
     return width, height
 
 
